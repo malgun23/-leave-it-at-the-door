@@ -2,7 +2,7 @@
 
 An interactive digital fiction read on a delivery courier's phone, at 23:47 on a rainy night in Gwangju, South Korea. Three orders, four doors, and a phone that will not stop counting.
 
-**Read it online:** https://malgun23.github.io/leave-it-at-the-door/
+**Read it online:** https://malgun23.github.io/-leave-it-at-the-door/
 
 ## About
 
